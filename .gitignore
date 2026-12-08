@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+build/
+coverage/
+*.tsbuildinfo
+.vercel/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+logs/
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
